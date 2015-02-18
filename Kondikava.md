@@ -41,8 +41,8 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
-* 5.1 Automaattestid (tähtajaline, 6. etapp) (1p)
-* 5.2 Jõudlustestid (tähtajaline, 6. etapp) (1p)
+* 5.1 Automaattestid (1p)
+* 5.2 Jõudlustestid (1p)
 
 ## 7. etapp: 12p 24.05
 * 8.1 HTML kehtivus (1p)
