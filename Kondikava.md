@@ -18,6 +18,11 @@
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
+* 1.1 Andmete salvestamine andmebaasi
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) 
+* 1.3 Agregeeritud andmete esitamine
+* 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) 
+* 1.5 Andmete surumine (st. data push) 
 
 ## 5. etapp:
 * 8.1 HTML kehtivus (1p)
