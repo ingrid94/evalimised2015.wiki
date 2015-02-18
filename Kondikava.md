@@ -1,20 +1,21 @@
-## 1. etapp: 2p + 1p(boonus)
+## 1. etapp: 2p + 1p(boonus) 15.02
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
 * 5.5. Prototüüp (1p)
 
-## 2. etapp:
+## 2. etapp: 08.03
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 * 5.6 Projektiplaan(1p)
 * 5.3 Rakenduse üles seadmine testkeskkonda(1p)
+Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 
-## 3. etapp:
+## 3. etapp: 22.03
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 
-## 4. etapp:
+## 4. etapp: 05.04
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
@@ -31,19 +32,19 @@
 * 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
 * 4.1 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (1p)
 
-## 5. etapp:
+## 5. etapp: 26.04
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 
-## 6. etapp:
+## 6. etapp: 10.05
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 * 5.1 Automaattestid (tähtajaline, 6. etapp) (1p)
 * 5.2 Jõudlustestid (tähtajaline, 6. etapp) (1p)
 
-## 7. etapp: 12p
+## 7. etapp: 12p 24.05
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
