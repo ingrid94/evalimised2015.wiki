@@ -1,6 +1,7 @@
 # Projekti rollid
 
 * Testimine - Ingrid
-* Andmebaasid/server side - Arvi
+* Andmebaasid - Arvi
+* Server side - Stenno
 * Dokumentatsioon - Ingrid
 * Veebilehe disain - Arvi
