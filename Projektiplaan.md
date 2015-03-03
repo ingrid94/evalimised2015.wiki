@@ -2,7 +2,7 @@
 
 ## Tehnoloogiad
 
-php, javascript, AJAX, MySQL
+Oleme omavahel kokku leppinud, et kasutame php, javascript, AJAX, MySQL
 
 ## Rollid
 
