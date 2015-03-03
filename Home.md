@@ -7,7 +7,7 @@
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 * 5.6 [Projektiplaan](https://github.com/ingrid94/evalimised2015/wiki/Projektiplaan)(1p)
-* 5.3 Rakenduse üles seadmine testkeskkonda(1p)
+* 5.3 [Testkeskkond](http://ev2015.cs.ut.ee/)(1p)
 Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 
 ## 3. etapp: 22.03
