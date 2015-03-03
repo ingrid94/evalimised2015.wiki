@@ -10,4 +10,4 @@ php, javascript, AJAX, MySQL
 
 ## Ajakava
 
-[Kava](https://github.com/ingrid94/evalimised2015/wiki/Kondikava)
+[Siin](https://github.com/ingrid94/evalimised2015/wiki) on kava, millal me midagi hindamiseks esitame. 
