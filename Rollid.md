@@ -1,4 +1,5 @@
 # Projekti rollid
+Üldiselt teevad kõik kõike, aga mingi kindla osa eest vastutavad: 
 
 * Testimine - Ingrid
 * Andmebaasid - Arvi
