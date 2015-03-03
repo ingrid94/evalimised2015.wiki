@@ -2,7 +2,7 @@
 
 ## Tehnoloogiad
 
-Oleme omavahel kokku leppinud, et kasutame php, javascript, AJAX, MySQL
+Oleme omavahel kokku leppinud, et kasutame php, javascript, AJAX, MySQL. Baasina kasutasime CodeIgniteri frame'i. 
 
 ## Rollid
 
