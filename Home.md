@@ -14,7 +14,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
-* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)
+* 1.2 [Andmebaasi andmete esitamine](https://github.com/ingrid94/evalimised2015/wiki/Andmebaasi-funktsionaalsused) (sh. JOIN lause) (1,2p)
 
 ## 4. etapp: 05.04
 * 8.1 HTML kehtivus (1p)
