@@ -2,7 +2,7 @@
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
 * 5.5. [Prototüüp](https://github.com/ingrid94/evalimised2015/wiki/Protot%C3%BC%C3%BCp) (1p)
 
-## 2. etapp: 08.03
+## 2. etapp: 5p 08.03
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
@@ -14,13 +14,13 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)
 
 ## 4. etapp: 05.04
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
 * 1.1 Andmete salvestamine andmebaasi (1p)
-* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
 * 1.3 Agregeeritud andmete esitamine (1p)
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) (1p)
 * 1.5 Andmete surumine (st. data push) (1p) 
