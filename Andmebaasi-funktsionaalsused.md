@@ -1,0 +1,1 @@
+Andmete esitamine on lehel Nimekiri, seal on üle kolme tabeli (Join lausega) esitatud andmed kandidaadi kohta. Tabeliteks on Users, Candidate, Fraction. 
