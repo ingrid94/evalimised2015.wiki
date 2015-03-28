@@ -1,3 +1,6 @@
+##Käesolev etapp: 4
+##Punkte kokku: 12,7p
+
 ## 1. etapp: 2p + 1p(boonus) 15.02
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
 * 5.5. [Prototüüp](https://github.com/ingrid94/evalimised2015/wiki/Protot%C3%BC%C3%BCp) (1p)
