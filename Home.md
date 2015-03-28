@@ -10,7 +10,7 @@
 * 5.3 [Testkeskkond](http://ev2015.cs.ut.ee/)(1p)
 Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 
-## 3. etapp: 22.03
+## 3. etapp: 4,2p + 0,5p(boonus) 22.03
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
