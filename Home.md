@@ -1,4 +1,4 @@
-###Käesolev etapp: 4
+###Käesolev etapp: 5
 ###Punkte kokku: 12,7p
 
 ## 1. etapp: 2p + 1p(boonus) 15.02
