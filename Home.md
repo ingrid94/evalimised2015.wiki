@@ -1,5 +1,5 @@
 ###Käesolev etapp: 5
-###Punkte kokku: 12,7p
+###Punkte kokku: 16,7p
 
 ## 1. etapp: 2p + 1p(boonus) 15.02
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
