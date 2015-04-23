@@ -30,7 +30,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
-* 1.1 Andmete salvestamine andmebaasi (0,8 p) (registreerimine)
+* 1.1 Andmete salvestamine andmebaasi (0,8p) +
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) (0,8 p) +
 * 1.5 Andmete surumine (st. data push) (0,8 p) (viimase seas) 
 * 2.1 Autentimine (ID-kaart, **facebook**, Google Account, Live Id, OpenId, ...) (0,8 p) 
