@@ -1,0 +1,1 @@
+TabelData plugin tekitab CSS erroreid validaatoris, mida ei saa välja kommenteerida, kuna siis ei saa plugin korrektselt töötada. (URI : http://ev2015.cs.ut.ee/assets/css/jquery.dataTables.css errorid ridadel 39, 40, 310, 313, 342, 346, 443, 446)
