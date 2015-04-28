@@ -26,7 +26,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 1.3 [Agregeeritud andmete esitamine](https://github.com/ingrid94/evalimised2015/wiki/Andmebaasi-funktsionaalsused) (1p)
 
 
-## 5. etapp: 26.04
+## 5. etapp: 26.04 +1p(boonus)
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
