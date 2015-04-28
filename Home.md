@@ -40,7 +40,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
-* 1.5 Andmete surumine (st. data push) (0,8 p) (viimase seas) 
+* 1.5 Andmete surumine (st. data push) (0,8 p) 
 * 2.2 AJAX kasutamine (0,8 p) 
 * 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (0,8 p) 
 * 2.4 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (0,8 p)
