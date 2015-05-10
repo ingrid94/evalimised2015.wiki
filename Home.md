@@ -43,7 +43,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 1.5 Andmete surumine (st. data push) (0,6 p) 
 * 2.2 AJAX kasutamine (0,6 p) 
 * 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (0,6 p) +
-* 2.4 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (0,6 p)
+* 2.4 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (0,6 p) + 
 * 3.1 AJAX viited (bookmarks) (0,6 p)
 * 5.1 Automaattestid (1p)
 * 5.2 Jõudlustestid (1p)
