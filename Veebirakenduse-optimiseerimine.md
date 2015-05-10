@@ -8,7 +8,7 @@ Link
 
 ## Peale optimiseerimist.
 ### PageSpeed Insights
-Link
+![](https://drive.google.com/file/d/0B3kaK1TMcCwIV3E3VzdHV1ZxZTQ/view?usp=sharing)
 
 ## Optimiseerimise protsessi kirjeldus
 
