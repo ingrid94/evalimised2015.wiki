@@ -4,11 +4,11 @@
 
 Enne optimiseerimist kasutatud analüsaatorite tulemused olid: 
 ### PageSpeed Insights
-Link
+![](http://i259.photobucket.com/albums/hh300/ingi9/PageSpeed%20Insights_enne_zps3rextj7t.png)
 
 ## Peale optimiseerimist.
 ### PageSpeed Insights
-![](https://drive.google.com/file/d/0B3kaK1TMcCwIV3E3VzdHV1ZxZTQ/view?usp=sharing)
+![](http://i259.photobucket.com/albums/hh300/ingi9/PageSpeed%20Insights_paumlrast_zps70uwo68k.png)
 
 ## Optimiseerimise protsessi kirjeldus
 
