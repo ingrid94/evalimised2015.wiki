@@ -40,11 +40,8 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
-* 1.5 Andmete surumine (st. data push) (0,6 p) 
-* 2.2 AJAX kasutamine (0,6 p) 
-* 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (0,6 p) +
-* 2.4 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (0,6 p) + 
-* 3.1 AJAX viited (bookmarks) (0,6 p)
+* 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (0,6 p) 
+* 2.4 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (0,6 p) 
 * 5.1 Automaattestid (1p)
 * 5.2 Jõudlustestid (1p)
 
@@ -58,3 +55,6 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 9.4 POST PUT HEAD jt. käskude korrektne kasutamine (1p)
 * 9.5 URI-de korrektne kasutamine (1p)
 * 9.6 Põhifunktsionaalsus toimib ka ilma Javascriptita (1p)
+* 1.5 Andmete surumine (st. data push) (0,6 p) 
+* 2.2 AJAX kasutamine (0,6 p) 
+* 3.1 AJAX viited (bookmarks) (0,6 p)
