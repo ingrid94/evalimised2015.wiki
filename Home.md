@@ -1,5 +1,5 @@
-###Käesolev etapp: 6
-###Punkte kokku: 16,7p
+###Käesolev etapp: 7
+###Punkte kokku: 24,7p
 
 ## 1. etapp: 2p + 1p(boonus) 15.02
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
@@ -26,7 +26,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 1.3 [Agregeeritud andmete esitamine](https://github.com/ingrid94/evalimised2015/wiki/Andmebaasi-funktsionaalsused) (1p)
 
 
-## 5. etapp: 26.04 +1p(boonus)
+## 5. etapp: 7+1p(boonus) 26.04 
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
