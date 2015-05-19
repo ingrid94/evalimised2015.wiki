@@ -1,5 +1,5 @@
-###Käesolev etapp: 7
-###Punkte kokku: 24,7p
+###Käesolev etapp: 8
+###Punkte kokku: 30,9p
 
 ## 1. etapp: 2p + 1p(boonus) 15.02
 * 5.4. Rakenduse koodirepositooriumi ülesseadmine (1p)
@@ -36,7 +36,7 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (0,8 p) 
 * 4.1 Autoriseerimine (0,8 p) 
 
-## 6. etapp: 10.05
+## 6. etapp: 6,2p 10.05
 * 8.1 HTML kehtivus (1p)
 * 8.2 CSS kehtivus (1p)
 * 8.3 Kujundus, sisu ja loogika eraldatud (1p)
