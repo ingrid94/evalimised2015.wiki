@@ -55,6 +55,3 @@ Selle etapi jooksul peaks valmima veebileht (HTML+CSS).
 * 9.4 POST PUT HEAD jt. käskude korrektne kasutamine (1p)
 * 9.5 URI-de korrektne kasutamine (1p)
 * 9.6 Põhifunktsionaalsus toimib ka ilma Javascriptita (1p)
-* 1.5 Andmete surumine (st. data push) (0,6 p) 
-* 2.2 AJAX kasutamine (0,6 p) 
-* 3.1 AJAX viited (bookmarks) (0,6 p)
